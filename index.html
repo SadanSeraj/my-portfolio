@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sadan Seraj · Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sadan Seraj, a full-stack developer skilled in ASP.NET Core, React and SQL Server. Explore projects, skills, experience and contact details."
+    />
+    <meta
+      name="theme-color"
+      content="#f6f4ff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#07060f"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="claude:search"
+      content="Personal developer portfolio for Sadan Seraj, a full-stack software engineer and MCA student. Sections for about, skills, experience, projects and contact, with a code-window hero, scrolling tech marquee and glowing cards. Aurora gradient background, light and dark themes, fully responsive. Similar to a modern developer resume website."
+    />
+    <link
+      rel="icon"
+      href="/assets/icons/favicon/favicon.svg"
+      type="image/svg+xml"
+    />
+    <link rel="icon" href="/assets/icons/favicon/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/assets/icons/favicon/site.webmanifest" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="aurora"><i></i><i></i><i></i></div>
+    <div class="gridbg"></div>
+    <div class="progress" id="prog"></div>
+    <a class="brand" href="#home" aria-label="Sadan Seraj, back to top"
+      ><svg
+        class="logo"
+        viewBox="0 0 64 64"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <defs>
+          <linearGradient
+            id="lg"
+            x1="6"
+            y1="4"
+            x2="58"
+            y2="60"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop offset="0" stop-color="#6d4aff" />
+            <stop offset=".55" stop-color="#d94fbf" />
+            <stop offset="1" stop-color="#ff4fa3" />
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="16" fill="url(#lg)" />
+        <path
+          d="M43 21c0-5.500-4.800-8.500-11-8.500s-11 3-11 8.800c0 5.800 5.600 7.700 11 9.200 5.400 1.500 11 3.500 11 9.800 0 5.800-4.800 8.700-11 8.700s-11-3.200-11-8.500"
+          fill="none"
+          stroke="#fff"
+          stroke-width="7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        /></svg><span class="bt">Sadan<span>.</span></span></a
+    >
+    <button
+      class="mb"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="nav"
+    >
+      <span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a
+      ><a href="#skills">Skills</a><a href="#experience">Experience</a
+      ><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="txt">
+        <div class="tag"><b></b>Open to internships &amp; full-time roles</div>
+        <h1>Hi, I’m <span class="grad">Sadan Seraj</span></h1>
+        <div class="role"><span id="t"></span><span class="cur"></span></div>
+        <p class="lead">
+          I build fast, secure and beautiful web applications with ASP.NET Core,
+          React and SQL Server. MCA student at Integral University.
+        </p>
+        <div class="btns">
+          <a class="btn p" href="#projects">View my work</a
+          ><a class="btn" href="mailto:sadanseraj9@gmail.com">Say hello</a
+          ><a
+            class="btn"
+            href="assets/Sadan_Seraj_CV.pdf"
+            download="Sadan_Seraj_CV.pdf"
+            >Download CV ↓</a
+          >
+        </div>
+      </div>
+      <div class="code-wrap" aria-hidden="true">
+        <span class="fchip c1">ASP.NET Core</span
+        ><span class="fchip c2">React</span
+        ><span class="fchip c3">SQL Server</span
+        ><span class="fchip c4">Node.js</span>
+        <div class="win">
+          <div class="bar"><i></i><i></i><i></i><span>sadan.js</span></div>
+          <pre><code><span class="k">const</span> <span class="v">sadan</span> = {
+  <span class="p">role</span>: <span class="s">"Full-Stack Developer"</span>,
+  <span class="p">stack</span>: [<span class="s">"ASP.NET Core"</span>,
+          <span class="s">"React"</span>, <span class="s">"SQL Server"</span>],
+  <span class="p">studying</span>: <span class="s">"MCA"</span>,
+  <span class="p">openToWork</span>: <span class="b">true</span>,
+};
+
+<span class="v">sadan</span>.<span class="f">buildSomethingGreat</span>();<span class="caret"></span></code></pre>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-n="8.7">0</b><span>CGPA in BCA</span></div>
+        <div class="stat"><b data-n="5">0</b><span>Projects shipped</span></div>
+        <div class="stat">
+          <b data-n="4">0</b><span>Months of industry work</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <div class="set">
+          <span>ASP.NET Core</span><span>React.js</span><span>SQL Server</span
+          ><span>Node.js</span><span>Express.js</span><span>MongoDB</span
+          ><span>JavaScript</span><span>Python</span><span>REST APIs</span
+          ><span>Git</span>
+        </div>
+        <div class="set dup">
+          <span>ASP.NET Core</span><span>React.js</span><span>SQL Server</span
+          ><span>Node.js</span><span>Express.js</span><span>MongoDB</span
+          ><span>JavaScript</span><span>Python</span><span>REST APIs</span
+          ><span>Git</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="rv">
+      <div class="eyebrow">About</div>
+      <div class="about">
+        <div>
+          <h2>Code with purpose.</h2>
+          <p class="sub">
+            I’m a full-stack developer who enjoys turning messy real-world
+            workflows into clean software. From role-based logistics platforms
+            to travel apps, I care about performance, usability and code that
+            other people can enjoy working in.
+          </p>
+          <p class="sub">
+            I turn ideas into products people love to use. I don’t just write
+            code, I build solutions that last. Curious by nature, I’m happiest
+            when I’m building something useful.
+          </p>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <h3>🎓 Education</h3>
+            <p><b>MCA</b>, Integral University<br />2025 – 2027 (Expected)</p>
+            <p style="margin-top: 10px">
+              <b>BCA</b>, Integral University<br />2022 – 2025 · CGPA 8.70
+            </p>
+          </div>
+          <div class="card">
+            <h3>🚀 Right now</h3>
+            <p>
+              Completing my MCA at Integral University while building full-stack
+              apps with ASP.NET Core, React and SQL Server, and looking for an
+              internship or full-time developer role.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="rv">
+      <div class="eyebrow">Toolbox</div>
+      <h2>Skills &amp; stack</h2>
+      <p class="sub">Technologies I use to design, build and ship.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="ico">⌨️</div>
+          <h3>Languages</h3>
+          <div class="chips">
+            <span>JavaScript</span><span>Python</span><span>C</span
+            ><span>SQL</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ico">⚙️</div>
+          <h3>Frameworks</h3>
+          <div class="chips">
+            <span>ASP.NET Core</span><span>React.js</span><span>Node.js</span
+            ><span>Express.js</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ico">🎨</div>
+          <h3>Technologies</h3>
+          <div class="chips">
+            <span>HTML5</span><span>CSS3</span><span>Bootstrap</span
+            ><span>REST APIs</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ico">🗄️</div>
+          <h3>Databases</h3>
+          <div class="chips">
+            <span>SQL Server</span><span>MySQL</span><span>MongoDB</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ico">🛠️</div>
+          <h3>Tools</h3>
+          <div class="chips">
+            <span>Git</span><span>VS Code</span><span>Visual Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="rv">
+      <div class="eyebrow">Journey</div>
+      <h2>Experience</h2>
+      <p class="sub">Hands-on, in a real team.</p>
+      <div class="tl">
+        <div class="card">
+          <div class="when">Jan 2025 – Apr 2025 · Mau, India</div>
+          <h3>Software Developer Intern · Coders Academy</h3>
+          <ul>
+            <li>
+              Built backend modules in ASP.NET Core and SQL Server covering
+              authentication, business logic and data management.
+            </li>
+            <li>
+              Created reusable, responsive UI components with React.js,
+              JavaScript and Bootstrap.
+            </li>
+            <li>
+              Integrated RESTful APIs, debugged and optimised code, and
+              collaborated in Agile sprints using Git.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="rv">
+      <div class="eyebrow">Selected work</div>
+      <h2>Projects</h2>
+      <p class="sub">Things I’ve designed, built and deployed.</p>
+      <div class="grid">
+        <div class="card proj">
+          <div class="n">01</div>
+          <span class="live">● Live</span>
+          <h3>Transport Management System</h3>
+          <p>
+            Full-stack logistics platform for consignment tracking and fleet
+            operations, with role-based authentication, secure REST APIs and
+            optimised SQL queries for faster data retrieval.
+          </p>
+          <div class="chips">
+            <span>ASP.NET Core</span><span>React.js</span
+            ><span>SQL Server</span>
+          </div>
+          <div class="links">
+            <a
+              href="https://tms.cubicleeight.com/"
+              target="_blank"
+              rel="noopener"
+              >Live demo ↗</a
+            >
+          </div>
+        </div>
+        <div class="card proj">
+          <div class="n">02</div>
+          <span class="live">● Live</span>
+          <h3>WanderLust</h3>
+          <p>
+            Travel listing app with secure user authentication, full CRUD
+            functionality, reviews and dynamic search and filtering across
+            villas, domes, farmhouses and more.
+          </p>
+          <div class="chips">
+            <span>Node.js</span><span>Express.js</span><span>MongoDB</span
+            ><span>EJS</span>
+          </div>
+          <div class="links">
+            <a
+              href="https://wanderlust-d3xn.onrender.com/listings"
+              target="_blank"
+              rel="noopener"
+              >Live demo ↗</a
+            ><a
+              href="https://github.com/SadanSeraj/WanderLust"
+              target="_blank"
+              rel="noopener"
+              >GitHub ↗</a
+            >
+          </div>
+        </div>
+        <div class="card proj">
+          <div class="n">03</div>
+          <span class="live">● Live</span>
+          <h3>Quote Generator</h3>
+          <p>
+            Responsive front-end app that fetches a fresh quote from a public
+            API on every click, updating the page without a reload through
+            asynchronous calls and DOM manipulation.
+          </p>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>API</span>
+          </div>
+          <div class="links">
+            <a
+              href="https://generaterandomquote.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >Live demo ↗</a
+            ><a
+              href="https://github.com/SadanSeraj/Quote-Generator"
+              target="_blank"
+              rel="noopener"
+              >GitHub ↗</a
+            >
+          </div>
+        </div>
+        <div class="card proj">
+          <div class="n">04</div>
+          <span class="live">● Live</span>
+          <h3>Simon Says Game</h3>
+          <p>
+            Interactive memory game inspired by the classic Simon. Watch the
+            colour sequence and repeat it from memory, while every level adds
+            one more colour so the sequence keeps growing. Fully responsive
+            across phones, tablets and desktops, with sound effects and
+            best-score tracking, and built to train attention and recall.
+          </p>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="links">
+            <a
+              href="https://simonbysadan.netlify.app"
+              target="_blank"
+              rel="noopener"
+              >Live demo ↗</a
+            >
+          </div>
+        </div>
+        <div class="card proj">
+          <div class="n">05</div>
+          <span class="live">● Live</span>
+          <h3>Baithka</h3>
+          <p>
+            Web and mobile platform that streamlines textile business operations
+            and automates digital saree draping. It manages products, production
+            workflows, inventory and client interactions, with analytics to help
+            businesses scale from startups to enterprises.
+          </p>
+          <div class="chips">
+            <span>Web</span><span>Mobile</span><span>Analytics</span
+            ><span>Automation</span>
+          </div>
+          <div class="links">
+            <a href="https://baithka.com" target="_blank" rel="noopener"
+              >Visit website ↗</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact rv">
+      <div class="card">
+        <div class="eyebrow">Contact</div>
+        <h2>Let’s build something <span class="grad">remarkable</span></h2>
+        <p class="sub" style="margin: 10px auto 0; max-width: 480px">
+          Have an opportunity, an idea or just want to say hi? My inbox is
+          always open.
+        </p>
+        <div class="btns">
+          <a class="btn p" href="mailto:sadanseraj9@gmail.com"
+            >sadanseraj9@gmail.com</a
+          >
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/sadanseraj"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          <a
+            class="btn"
+            href="https://github.com/SadanSeraj"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <!-- <a
+            class="btn"
+            href="assets/Sadan_Seraj_CV.pdf"
+            download="Sadan_Seraj_CV.pdf"
+            >Resume</a
+          > -->
+        </div>
+      </div>
+    </section>
+    <footer>© 2026 Sadan Seraj · Designed &amp; built with care</footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

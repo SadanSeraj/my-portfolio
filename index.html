@@ -37,6 +37,35 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap"
       rel="stylesheet"
     />
+    <style>
+      @media (max-width: 700px) {
+        a.brand {
+          display: flex;
+          align-items: center;
+          gap: 9px;
+          position: fixed;
+          left: 14px;
+          top: calc(env(safe-area-inset-top, 0px) + 9px);
+          height: 46px;
+          z-index: 20;
+          font: 700 20px/1 var(--disp);
+          color: var(--tx);
+          text-decoration: none;
+          white-space: nowrap;
+        }
+        a.brand .logo {
+          width: 36px;
+          height: 36px;
+          flex: none;
+        }
+        a.brand .bt {
+          color: var(--tx);
+        }
+        a.brand .bt span {
+          color: var(--c);
+        }
+      }
+    </style>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -74,8 +103,9 @@
           stroke-width="7"
           stroke-linecap="round"
           stroke-linejoin="round"
-        /></svg>
-        <span class="bt">Sadan<span>.</span></span></a
+        />
+      </svg>
+      <span class="bt">Sadan<span>.</span></span></a
     >
     <button
       class="mb"

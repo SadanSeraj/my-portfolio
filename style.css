@@ -710,16 +710,25 @@ nav a:focus-visible,
 }
 @media (max-width: 700px) {
   .brand {
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 9px;
     position: fixed;
     z-index: 20;
-    left: 18px;
-    top: calc(env(safe-area-inset-top, 0px) + 17px);
-    font: 700 22px var(--disp);
+    left: calc(env(safe-area-inset-left, 0px) + 14px);
+    top: calc(env(safe-area-inset-top, 0px) + 9px);
+    height: 46px; /* same height as the menu button */
+    font: 700 20px/1 var(--disp);
     color: var(--tx);
     text-decoration: none;
+    white-space: nowrap;
   }
-  .brand span {
+  .logo {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+  .bt span {
     color: var(--c);
   }
   .mb {
